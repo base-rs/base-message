@@ -1,5 +1,9 @@
 # Releases
 
+## Unreleased
+
+- Declare Rust 1.88 as the minimum supported version in `rust-version`, the version the Bake development tooling requires: with an older version, Cargo's version-aware resolver selected two `bake` versions for the private task package, which then failed to build.
+
 ## v0.1.0
 
 - Add `FieldType`, whose combination marker, `Singleton`, `List`, or `Separate`, decides how a field's instances combine, and `#[derive(FieldSection)]`, which generates the interpretation of a header or trailer section into a struct: duplicate singletons are errors, lists respect quoted commas, invalid values follow each field's policy, forbidden fields are refused, and undeclared fields are ignored or rejected.

@@ -161,13 +161,13 @@ fn expand(input: &DeriveInput) -> syn::Result<TokenStream2> {
         match kind {
             Some(Member::Declared(name, invalid)) => {
                 let container = container(&field.ty);
-                if let (Container::Required, Some(invalid)) = (&container, &invalid) {
-                    if invalid == "Ignore" {
-                        return Err(Error::new(
-                            invalid.span(),
-                            "a required field always treats an invalid value as an error; declare it as `Option<T>` to make it optional",
-                        ));
-                    }
+                if let (Container::Required, Some(invalid)) = (&container, &invalid)
+                    && invalid == "Ignore"
+                {
+                    return Err(Error::new(
+                        invalid.span(),
+                        "a required field always treats an invalid value as an error; declare it as `Option<T>` to make it optional",
+                    ));
                 }
                 declared.push(Declared {
                     container,
