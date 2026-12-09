@@ -14,8 +14,9 @@ note: expected this to be `Other`
 note: required by a bound in `interpret`
   --> src/field_section.rs
    |
+   | pub trait FieldSection<'a>: Sized {
+...
    |     fn interpret<I>(fields: I) -> Result<Self, FieldError>
-   |        --------- required by a bound in this associated function
 ...
    |         I::Item: IntoField<'a, Self>,
    |                  ^^^^^^^^^^^^^^^^^^^ required by this bound in `FieldSection::interpret`
@@ -36,8 +37,9 @@ note: expected this to be `Other`
 note: required by a bound in `interpret`
   --> src/field_section.rs
    |
+   | pub trait FieldSection<'a>: Sized {
+...
    |     fn interpret<I>(fields: I) -> Result<Self, FieldError>
-   |        --------- required by a bound in this associated function
 ...
    |         I::Item: IntoField<'a, Self>,
    |                  ^^^^^^^^^^^^^^^^^^^ required by this bound in `FieldSection::interpret`
