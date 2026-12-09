@@ -2,7 +2,7 @@
 name = "base-message"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "Interpret the header and trailer field sections of protocol messages into typed structs"
 repository = "https://github.com/base-rs/base-message"

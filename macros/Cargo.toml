@@ -2,7 +2,7 @@
 name = "base-message-macros"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "The derive macro for base-message field sections"
 repository = "https://github.com/base-rs/base-message"
