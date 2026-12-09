@@ -149,6 +149,7 @@ fn shared_runner_smokes_every_scenario() {
         .smoke_executable(
             package,
             std::path::Path::new(BINARY),
+            &[],
             &directory.path().join("smoke"),
             Some(directory.path().join("lock")),
         )

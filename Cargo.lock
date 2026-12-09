@@ -42,9 +42,9 @@ dependencies = [
 
 [[package]]
 name = "bake-benchmark"
-version = "0.1.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1f503c3ed9be5c4f255f78b3a5aac368c577dd007812af27f880741e4950cf03"
+checksum = "d5c6e1e2995a16548a8757c2ffbb20e9d1d6374dfe192dd8b0a175a72b949393"
 dependencies = [
  "bake",
  "base-benchmark",
@@ -137,15 +137,16 @@ dependencies = [
 
 [[package]]
 name = "base-benchmark"
-version = "0.1.0"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "59a5aace7f16963c710b1a522ebcbe91e77809c9fcb5620b6c7e7a7e968d0991"
+checksum = "ea3f4d14d2881f9d0a7afaaba194c107cdcd4ba530942a8a3a669ff5fe107250"
 dependencies = [
  "nix",
  "serde",
  "serde_json",
  "sha2",
  "signal-hook",
+ "toml",
 ]
 
 [[package]]
